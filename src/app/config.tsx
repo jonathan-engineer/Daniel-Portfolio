@@ -1,4 +1,4 @@
-import { FaTelegram } from "react-icons/fa";
+﻿import { FaTelegram } from "react-icons/fa";
 import { FaDiscord } from "react-icons/fa6";
 import { SiBluesky, SiPython } from "react-icons/si";
 import {
@@ -160,7 +160,6 @@ export const siteConfig = {
                     "Studio Aurora is my web agency, delivering premium websites and web applications for clients worldwide. The agency site itself showcases our portfolio, services, and approach - built with Next.js, Tailwind CSS, and Framer Motion for a polished, high-performance experience that reflects the quality we bring to every client project.",
                 logo: "/projects/studio-aurora/icon.svg",
                 thumbnail: "/projects/studio-aurora/1.png",
-                repoLink: "",
                 technologies: [
                     {
                         icon: <RiNextjsFill className="text-[#FFF]" />,
@@ -201,7 +200,6 @@ export const siteConfig = {
                     "GenZify is an AI-powered tool I developed to transform everyday text into trendy Gen Z-style language. I managed both the front-end design and back-end development, integrating AI functionality for smooth and creative rephrasings. The platform delivers a fun, engaging experience, perfect for anyone looking to add a modern twist to their communication. This project highlights my skills in blending AI with user-centric design to create a playful, interactive web tool.",
                 logo: "/projects/genz/genz-logo.webp",
                 thumbnail: "/projects/genz/genz-thumbnail.webp",
-                repoLink: "https://github.com/yuto-kazuma/genzify-app",
                 technologies: [
                     {
                         icon: <RiNextjsFill className="text-[#FFF]" />,
@@ -242,7 +240,6 @@ export const siteConfig = {
                     "WhatAboutPets is a comprehensive blog and e-commerce platform I built to provide valuable insights into pet care, health, and wellness. Alongside engaging articles, the site features an integrated WooCommerce store, offering a variety of pet-related products. I managed everything from designing the user-friendly interface to implementing SEO strategies and setting up the online shop. This project highlights my expertise in both content-driven sites and e-commerce solutions, creating a complete experience for pet lovers.",
                 logo: "/projects/whataboutpets/whataboutpets-logo.webp",
                 thumbnail: "/projects/whataboutpets/whataboutpets-thumbnail.webp",
-                repoLink: "",
                 technologies: [
                     {
                         icon: <RiNextjsFill className="text-[#FFF]" />,
@@ -292,7 +289,6 @@ export const siteConfig = {
                     "Developed for a client, Plaiful is a comprehensive AI agent directory platform built on Next.js. This project involved significant customization of the OpenAlternative codebase to create a dedicated platform for discovering and comparing AI agents focused on the banking and credit union sector. I implemented advanced filtering, search capabilities, and built a modern, intuitive interface for users to easily find AI solutions tailored to their specific needs.",
                 logo: "/projects/plaiful/plaiful-logo.webp",
                 thumbnail: "/projects/plaiful/plaiful-thumbnail.webp",
-                repoLink: "https://github.com/yuto-kazuma/plai",
                 technologies: [
                     {
                         icon: <RiNextjsFill className="text-[#FFF]" />,
@@ -334,7 +330,6 @@ export const siteConfig = {
                     "Built for a client, Zambia Casino is a sleek landing page for an online casino targeting the Zambian market. I designed and developed a responsive, high-performance site that effectively showcases the casino's offerings, promotions, and games. The project emphasizes strong visual elements, fast loading times, and intuitive navigation to optimize user engagement and conversion rates in the competitive online gambling space.",
                 logo: "/projects/zambia/zambia-logo.webp",
                 thumbnail: "/projects/zambia/zambia-thumbnail.webp",
-                repoLink: "",
                 technologies: [
                     {
                         icon: <RiNextjsFill className="text-[#FFF]" />,
@@ -377,7 +372,6 @@ export const siteConfig = {
                     "Crypto liquidity detection and algorithmic trading bot with order book analysis, stop-loss clusters, and liquidity sweep detection. Supports multi-exchange trading across Binance, Bybit, Kraken, and OKX for quant research, trading signals, and market microstructure analysis.",
                 logo: "/logox.png",
                 thumbnail: "/Portfolio.png",
-                repoLink: "https://github.com/yuto-kazuma/crypto-ai-trading-bot",
                 technologies: [
                     {
                         icon: <SiPython className="text-[#339933]" />,
@@ -402,7 +396,6 @@ export const siteConfig = {
                     "Infrastructure tooling for running and managing blockchain nodes in production environments. Built for developers who need reliable node deployment, monitoring, and operational workflows across decentralized networks.",
                 logo: "/logox.png",
                 thumbnail: "/Portfolio.png",
-                repoLink: "https://github.com/yuto-kazuma/dapp-node",
                 technologies: [
                     {
                         icon: <SiDocker className="text-[#2496ED]" />,
@@ -427,7 +420,6 @@ export const siteConfig = {
                     "High-performance Solana trading bot written in Rust for low-latency on-chain execution. Focused on mempool monitoring, transaction routing, and automated trading strategies in the Solana ecosystem.",
                 logo: "/logox.png",
                 thumbnail: "/Portfolio.png",
-                repoLink: "https://github.com/yuto-kazuma/solana-sniper-bot",
                 technologies: [
                     {
                         icon: <SiRust className="text-[#DEA584]" />,
@@ -452,7 +444,6 @@ export const siteConfig = {
                     "Smart contract development for decentralized finance protocols, covering lending, liquidity, and on-chain financial primitives. Built with Solidity, Hardhat, and Ethereum tooling for secure DeFi architecture.",
                 logo: "/logox.png",
                 thumbnail: "/Portfolio.png",
-                repoLink: "https://github.com/yuto-kazuma/solidity-defi",
                 technologies: [
                     {
                         icon: <SiSolidity className="text-[#3178C6]" />,
@@ -477,7 +468,6 @@ export const siteConfig = {
                     "A Web3 casino platform with on-chain game logic and wallet-connected gameplay. Built with TypeScript and modern Web3 tooling for transparent, decentralized gaming experiences.",
                 logo: "/logox.png",
                 thumbnail: "/Portfolio.png",
-                repoLink: "https://github.com/yuto-kazuma/web3-casino",
                 technologies: [
                     {
                         icon: <SiTypescript className="text-[#3178C6]" />,

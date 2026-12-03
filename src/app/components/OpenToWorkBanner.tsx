@@ -4,7 +4,6 @@ import React, { useState, useEffect } from 'react';
 import { FaBriefcase } from "react-icons/fa";
 import { IoClose } from "react-icons/io5";
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa"; // Assuming these icons are needed
 import Link from 'next/link';
 import { siteConfig } from "@/app/config";
 import ReadingProgressBar from '@/app/components/ReadingProgressBar';

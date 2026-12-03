@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { createPortal } from "react-dom";
 import ProjectTechStack from "./ProjectTechStack";
-import { FaGithub, FaLink, FaArrowLeft, FaArrowRight, FaImage, FaVideo, FaPlay, FaExpand, FaCompress } from "react-icons/fa";
+import { FaLink, FaArrowLeft, FaArrowRight, FaImage, FaVideo, FaPlay, FaExpand, FaCompress } from "react-icons/fa";
 import { IoClose } from "react-icons/io5";
 import { useInView } from "react-intersection-observer";
 import Hls from 'hls.js';
@@ -14,7 +14,6 @@ type TProps = {
     title: string;
     description: string;
     logo: string;
-    repoLink: string;
     technologies: {
         icon: React.ReactNode;
         name: string;
@@ -266,7 +265,6 @@ export default function ProjectCard({
     logo,
     technologies,
     link,
-    repoLink,
     thumbnail,
     previewImages = ["/Portfolio.png"], // Default placeholder
     previewVideos = [], // Default empty
@@ -346,7 +344,7 @@ export default function ProjectCard({
         }
     };
 
-    const titleHref = link || repoLink;
+    const titleHref = link;
 
     return (
         <div className="lg:hover:bg-[rgb(255,255,255,0.05)] pl-0 lg:pl-2 p-2 rounded-lg transition-all duration-300 group relative">
@@ -424,8 +422,8 @@ export default function ProjectCard({
             )}
 
             {/* Links */}
-            <div className="my-4 space-y-1">
-                {link && link !== repoLink && (
+            {link && (
+                <div className="my-4 space-y-1">
                     <Link
                         href={link}
                         target="_blank"
@@ -437,21 +435,8 @@ export default function ProjectCard({
                         />
                         {link.split("://")[1]}
                     </Link>
-                )}
-                {repoLink && (
-                    <Link
-                        href={repoLink}
-                        target="_blank"
-                        className="text-slate-350 !text-[11px] lg:text-sm lg:px-2 block hover:text-pink-500 transition-all duration-300"
-                    >
-                        <FaGithub
-                            size={16}
-                            className="inline-block mr-2 text-violet-500"
-                        />
-                        {repoLink.split("://")[1]}
-                    </Link>
-                )}
-            </div>
+                </div>
+            )}
 
             {/* Tech stack */}
             <ProjectTechStack technologies={technologies} />
@@ -597,33 +582,20 @@ export default function ProjectCard({
                                         <h4 className="text-xs uppercase text-white font-semibold mb-2">Project details</h4>
                                         
                                         {/* Links */}
-                                        <div className="mb-4 space-y-2">
-                                            {link && link !== repoLink && (
+                                        {link && (
+                                            <div className="mb-4 space-y-2">
                                                 <div className="flex items-center gap-2">
-                                                    <FaLink className="text-violet-500" size={14} /> 
-                                                    <Link 
-                                                        href={link} 
-                                                        target="_blank" 
+                                                    <FaLink className="text-violet-500" size={14} />
+                                                    <Link
+                                                        href={link}
+                                                        target="_blank"
                                                         className="text-slate-350 text-xs hover:text-pink-500 transition-colors"
                                                     >
                                                         {link.split("://")[1]}
                                                     </Link>
                                                 </div>
-                                            )}
-                                            
-                                            {repoLink && (
-                                                <div className="flex items-center gap-2">
-                                                    <FaGithub className="text-violet-500" size={14} /> 
-                                                    <Link 
-                                                        href={repoLink} 
-                                                        target="_blank" 
-                                                        className="text-slate-350 text-xs hover:text-pink-500 transition-colors"
-                                                    >
-                                                        {repoLink.split("://")[1]}
-                                                    </Link>
-                                                </div>
-                                            )}
-                                        </div>
+                                            </div>
+                                        )}
                                         
                                         {/* Tech stack */}
                                         <h4 className="text-xs uppercase text-white font-semibold mb-2">Built with</h4>
@@ -640,28 +612,18 @@ export default function ProjectCard({
                                         </div>
                                         
                                         {/* Visit buttons */}
-                                        <div className="mt-auto pt-2 flex gap-2">
-                                            {link && link !== repoLink && (
-                                                <Link 
-                                                    href={link} 
-                                                    target="_blank" 
+                                        {link && (
+                                            <div className="mt-auto pt-2 flex gap-2">
+                                                <Link
+                                                    href={link}
+                                                    target="_blank"
                                                     className="flex-1 flex items-center justify-center gap-1.5 px-3 py-2 bg-violet-600/80 hover:bg-violet-700 text-white rounded transition-colors text-xs"
                                                 >
                                                     <FaLink size={12} />
                                                     Visit Website
                                                 </Link>
-                                            )}
-                                            {repoLink && (
-                                                <Link 
-                                                    href={repoLink} 
-                                                    target="_blank" 
-                                                    className="flex-1 flex items-center justify-center gap-1.5 px-3 py-2 bg-[#333]/50 hover:bg-[#333] text-white rounded transition-colors text-xs"
-                                                >
-                                                    <FaGithub size={12} />
-                                                    View Code
-                                                </Link>
-                                            )}
-                                        </div>
+                                            </div>
+                                        )}
                                     </div>
                                 </div>
                             </div>
